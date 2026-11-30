@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "source": "tradier-fundamentals",
   "fetched": 1757,
   "payers": 1222,
@@ -1375,23 +1375,23 @@
       "lastExDate": "2026-10-02"
     },
     "BND": {
-      "exDate": "2026-12-02",
-      "status": "projected",
-      "declaredDate": null,
-      "DivDate": null,
-      "amount": 0.256802,
+      "exDate": "2026-12-01",
+      "status": "declared",
+      "declaredDate": "2026-01-27",
+      "DivDate": "2026-01-27",
+      "amount": 0.254339,
       "frequency": "monthly",
-      "payDate": "2026-12-05",
+      "payDate": "2026-12-03",
       "lastExDate": "2026-11-02"
     },
     "BNDX": {
-      "exDate": "2026-12-02",
-      "status": "projected",
-      "declaredDate": null,
-      "DivDate": null,
-      "amount": 0.12,
+      "exDate": "2026-12-01",
+      "status": "declared",
+      "declaredDate": "2026-01-28",
+      "DivDate": "2026-01-28",
+      "amount": 0.1182,
       "frequency": "monthly",
-      "payDate": "2026-12-05",
+      "payDate": "2026-12-03",
       "lastExDate": "2026-11-02"
     },
     "BNL": {
@@ -10905,13 +10905,13 @@
       "lastExDate": "2026-09-01"
     },
     "VCIT": {
-      "exDate": "2026-12-02",
-      "status": "projected",
-      "declaredDate": null,
-      "DivDate": null,
-      "amount": 0.3501,
+      "exDate": "2026-12-01",
+      "status": "declared",
+      "declaredDate": "2026-01-27",
+      "DivDate": "2026-01-27",
+      "amount": 0.3461,
       "frequency": "monthly",
-      "payDate": "2026-12-05",
+      "payDate": "2026-12-03",
       "lastExDate": "2026-11-02"
     },
     "VCR": {
@@ -10925,13 +10925,13 @@
       "lastExDate": "2026-09-23"
     },
     "VCSH": {
-      "exDate": "2026-12-02",
-      "status": "projected",
-      "declaredDate": null,
-      "DivDate": null,
-      "amount": 0.3045,
+      "exDate": "2026-12-01",
+      "status": "declared",
+      "declaredDate": "2026-01-27",
+      "DivDate": "2026-01-27",
+      "amount": 0.3036,
       "frequency": "monthly",
-      "payDate": "2026-12-05",
+      "payDate": "2026-12-03",
       "lastExDate": "2026-11-02"
     },
     "VCTR": {
@@ -11315,13 +11315,13 @@
       "lastExDate": "2026-09-18"
     },
     "VTEB": {
-      "exDate": "2026-12-02",
-      "status": "projected",
-      "declaredDate": null,
-      "DivDate": null,
-      "amount": 0.1436,
+      "exDate": "2026-12-01",
+      "status": "declared",
+      "declaredDate": "2026-01-27",
+      "DivDate": "2026-01-27",
+      "amount": 0.1496,
       "frequency": "monthly",
-      "payDate": "2026-12-05",
+      "payDate": "2026-12-03",
       "lastExDate": "2026-11-02"
     },
     "VTI": {
