@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-14",
   "source": "tradier-fundamentals",
   "fetched": 1757,
-  "payers": 1223,
+  "payers": 1222,
   "symbols": {
     "A": {
       "exDate": "2027-01-05",
@@ -737,11 +737,11 @@
     "APO": {
       "exDate": "2026-12-31",
       "status": "declared",
-      "declaredDate": "2026-12-03",
-      "DivDate": "2026-12-03",
-      "amount": 0.7048,
-      "frequency": "quarterly",
-      "payDate": "2027-01-29",
+      "declaredDate": null,
+      "DivDate": null,
+      "amount": null,
+      "frequency": "irregular",
+      "payDate": null,
       "lastExDate": "2026-11-18"
     },
     "APOG": {
@@ -1603,16 +1603,6 @@
       "frequency": "quarterly",
       "payDate": "2027-02-22",
       "lastExDate": "2026-11-10"
-    },
-    "CALM": {
-      "exDate": "2027-01-27",
-      "status": "projected",
-      "declaredDate": null,
-      "DivDate": null,
-      "amount": 0.36,
-      "frequency": "quarterly",
-      "payDate": "2027-02-11",
-      "lastExDate": "2026-04-29"
     },
     "CARR": {
       "exDate": "2027-01-20",
