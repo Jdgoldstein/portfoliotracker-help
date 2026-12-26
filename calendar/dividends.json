@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "source": "tradier-fundamentals",
   "fetched": 1757,
   "payers": 1223,
@@ -2975,13 +2975,13 @@
       "lastExDate": "2026-12-15"
     },
     "DXJ": {
-      "exDate": "2026-12-25",
+      "exDate": "2027-03-26",
       "status": "projected",
       "declaredDate": null,
       "DivDate": null,
       "amount": 0.08,
       "frequency": "quarterly",
-      "payDate": "2026-12-29",
+      "payDate": "2027-03-30",
       "lastExDate": "2026-09-25"
     },
     "EBAY": {
@@ -4665,13 +4665,13 @@
       "lastExDate": "2026-12-15"
     },
     "HEDJ": {
-      "exDate": "2026-12-25",
+      "exDate": "2027-03-26",
       "status": "projected",
       "declaredDate": null,
       "DivDate": null,
       "amount": 0.045,
       "frequency": "quarterly",
-      "payDate": "2026-12-28",
+      "payDate": "2027-03-29",
       "lastExDate": "2026-09-25"
     },
     "HFWA": {
