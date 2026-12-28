@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "source": "tradier-fundamentals",
   "fetched": 1757,
   "payers": 1223,
@@ -2725,13 +2725,13 @@
       "lastExDate": "2026-12-15"
     },
     "DGRW": {
-      "exDate": "2027-01-23",
-      "status": "projected",
-      "declaredDate": null,
-      "DivDate": null,
-      "amount": 0.055,
+      "exDate": "2026-12-28",
+      "status": "declared",
+      "declaredDate": "2025-12-08",
+      "DivDate": "2025-12-08",
+      "amount": 0.22286,
       "frequency": "monthly",
-      "payDate": "2027-01-25",
+      "payDate": "2026-12-30",
       "lastExDate": "2026-11-24"
     },
     "DGX": {
@@ -2765,13 +2765,13 @@
       "lastExDate": "2026-12-23"
     },
     "DHS": {
-      "exDate": "2027-01-23",
-      "status": "projected",
-      "declaredDate": null,
-      "DivDate": null,
-      "amount": 0.32,
+      "exDate": "2026-12-28",
+      "status": "declared",
+      "declaredDate": "2025-12-10",
+      "DivDate": "2025-12-10",
+      "amount": 0.51284,
       "frequency": "monthly",
-      "payDate": "2027-01-25",
+      "payDate": "2026-12-30",
       "lastExDate": "2026-11-24"
     },
     "DIA": {
@@ -2805,13 +2805,13 @@
       "lastExDate": "2026-12-16"
     },
     "DIVO": {
-      "exDate": "2026-12-27",
+      "exDate": "2027-01-26",
       "status": "projected",
       "declaredDate": null,
       "DivDate": null,
       "amount": 0.18088,
       "frequency": "monthly",
-      "payDate": "2026-12-28",
+      "payDate": "2027-01-27",
       "lastExDate": "2026-11-27"
     },
     "DKS": {
@@ -2975,13 +2975,13 @@
       "lastExDate": "2026-12-15"
     },
     "DXJ": {
-      "exDate": "2027-03-26",
-      "status": "projected",
-      "declaredDate": null,
-      "DivDate": null,
-      "amount": 0.08,
+      "exDate": "2026-12-28",
+      "status": "declared",
+      "declaredDate": "2025-12-10",
+      "DivDate": "2025-12-10",
+      "amount": 1.00812,
       "frequency": "quarterly",
-      "payDate": "2027-03-30",
+      "payDate": "2026-12-30",
       "lastExDate": "2026-09-25"
     },
     "EBAY": {
@@ -4665,13 +4665,13 @@
       "lastExDate": "2026-12-15"
     },
     "HEDJ": {
-      "exDate": "2027-03-26",
-      "status": "projected",
-      "declaredDate": null,
-      "DivDate": null,
-      "amount": 0.045,
+      "exDate": "2026-12-28",
+      "status": "declared",
+      "declaredDate": "2025-12-08",
+      "DivDate": "2025-12-08",
+      "amount": 0.15798,
       "frequency": "quarterly",
-      "payDate": "2027-03-29",
+      "payDate": "2026-12-30",
       "lastExDate": "2026-09-25"
     },
     "HFWA": {
