@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "source": "tradier-fundamentals",
   "fetched": 1757,
   "payers": 1223,
@@ -75,13 +75,13 @@
       "lastExDate": "2026-12-10"
     },
     "AAXJ": {
-      "exDate": "2027-06-15",
-      "status": "projected",
-      "declaredDate": null,
-      "DivDate": null,
-      "amount": 1.40294,
+      "exDate": "2026-12-30",
+      "status": "declared",
+      "declaredDate": "2026-12-29",
+      "DivDate": "2026-12-29",
+      "amount": 0.052694,
       "frequency": "semi-annual",
-      "payDate": "2027-06-18",
+      "payDate": "2027-01-05",
       "lastExDate": "2026-12-15"
     },
     "ABBV": {
@@ -645,14 +645,14 @@
       "lastExDate": "2026-12-04"
     },
     "AMT": {
-      "exDate": "2026-12-29",
-      "status": "declared",
-      "declaredDate": "2026-12-04",
-      "DivDate": "2026-12-04",
+      "exDate": "2027-03-30",
+      "status": "projected",
+      "declaredDate": null,
+      "DivDate": null,
       "amount": 1.79,
       "frequency": "quarterly",
-      "payDate": "2027-02-01",
-      "lastExDate": "2026-09-30"
+      "payDate": "2027-04-23",
+      "lastExDate": "2026-12-29"
     },
     "ANDE": {
       "exDate": "2027-01-04",
@@ -805,10 +805,10 @@
       "lastExDate": "2026-11-03"
     },
     "ARR": {
-      "exDate": "2027-01-14",
-      "status": "projected",
-      "declaredDate": null,
-      "DivDate": null,
+      "exDate": "2027-01-15",
+      "status": "declared",
+      "declaredDate": "2026-12-28",
+      "DivDate": "2026-12-28",
       "amount": 0.24,
       "frequency": "monthly",
       "payDate": "2027-01-28",
@@ -1086,12 +1086,12 @@
     },
     "BATT": {
       "exDate": "2026-12-30",
-      "status": "projected",
-      "declaredDate": null,
-      "DivDate": null,
-      "amount": 0.25552604,
+      "status": "declared",
+      "declaredDate": "2026-01-19",
+      "DivDate": "2026-01-19",
+      "amount": 0.25773971,
       "frequency": "annual",
-      "payDate": "2027-01-01",
+      "payDate": "2026-12-31",
       "lastExDate": "2025-12-30"
     },
     "BAX": {
@@ -1345,13 +1345,13 @@
       "lastExDate": "2026-12-08"
     },
     "BLOK": {
-      "exDate": "2027-06-29",
-      "status": "projected",
-      "declaredDate": null,
-      "DivDate": null,
-      "amount": 0.0799,
+      "exDate": "2026-12-30",
+      "status": "declared",
+      "declaredDate": "2026-01-14",
+      "DivDate": "2026-01-14",
+      "amount": 0.01071354,
       "frequency": "annual",
-      "payDate": "2027-07-01",
+      "payDate": "2026-12-31",
       "lastExDate": "2026-06-29"
     },
     "BMI": {
@@ -2805,13 +2805,13 @@
       "lastExDate": "2026-12-16"
     },
     "DIVO": {
-      "exDate": "2027-01-26",
-      "status": "projected",
-      "declaredDate": null,
-      "DivDate": null,
-      "amount": 0.18088,
+      "exDate": "2026-12-30",
+      "status": "declared",
+      "declaredDate": "2026-01-13",
+      "DivDate": "2026-01-13",
+      "amount": 0.18172,
       "frequency": "monthly",
-      "payDate": "2027-01-27",
+      "payDate": "2026-12-31",
       "lastExDate": "2026-11-27"
     },
     "DKS": {
@@ -3925,13 +3925,13 @@
       "lastExDate": "2026-11-03"
     },
     "FINX": {
-      "exDate": "2027-06-28",
-      "status": "projected",
-      "declaredDate": null,
-      "DivDate": null,
-      "amount": 0.042852,
+      "exDate": "2026-12-30",
+      "status": "declared",
+      "declaredDate": "2026-12-29",
+      "DivDate": "2026-12-29",
+      "amount": 0.000112,
       "frequency": "semi-annual",
-      "payDate": "2027-07-06",
+      "payDate": "2027-01-07",
       "lastExDate": "2026-06-29"
     },
     "FIS": {
@@ -4595,14 +4595,14 @@
       "lastExDate": "2026-11-18"
     },
     "HASI": {
-      "exDate": "2026-12-29",
-      "status": "declared",
-      "declaredDate": "2026-11-05",
-      "DivDate": "2026-11-05",
+      "exDate": "2027-03-30",
+      "status": "projected",
+      "declaredDate": null,
+      "DivDate": null,
       "amount": 0.425,
       "frequency": "quarterly",
-      "payDate": "2027-01-08",
-      "lastExDate": "2026-10-02"
+      "payDate": "2027-04-11",
+      "lastExDate": "2026-12-29"
     },
     "HBAN": {
       "exDate": "2027-03-19",
@@ -5015,14 +5015,14 @@
       "lastExDate": "2026-11-02"
     },
     "HYD": {
-      "exDate": "2026-12-29",
-      "status": "declared",
-      "declaredDate": "2026-01-15",
-      "DivDate": "2026-01-15",
+      "exDate": "2027-01-28",
+      "status": "projected",
+      "declaredDate": null,
+      "DivDate": null,
       "amount": 0.1829,
       "frequency": "monthly",
-      "payDate": "2026-12-31",
-      "lastExDate": "2026-12-01"
+      "payDate": "2027-01-31",
+      "lastExDate": "2026-12-29"
     },
     "HYG": {
       "exDate": "2027-01-17",
@@ -5305,14 +5305,14 @@
       "lastExDate": "2026-10-08"
     },
     "INVH": {
-      "exDate": "2026-12-29",
-      "status": "declared",
-      "declaredDate": "2026-12-11",
-      "DivDate": "2026-12-11",
+      "exDate": "2027-03-30",
+      "status": "projected",
+      "declaredDate": null,
+      "DivDate": null,
       "amount": 0.31,
       "frequency": "quarterly",
-      "payDate": "2027-01-22",
-      "lastExDate": "2026-09-24"
+      "payDate": "2027-04-21",
+      "lastExDate": "2026-12-29"
     },
     "IOSP": {
       "exDate": "2027-05-18",
@@ -6425,13 +6425,13 @@
       "lastExDate": "2026-11-06"
     },
     "LXP": {
-      "exDate": "2026-12-29",
+      "exDate": "2027-03-30",
       "status": "projected",
       "declaredDate": null,
       "DivDate": null,
       "amount": 0.7,
       "frequency": "quarterly",
-      "payDate": "2027-01-13",
+      "payDate": "2027-04-14",
       "lastExDate": "2026-06-30"
     },
     "LYB": {
@@ -7925,13 +7925,13 @@
       "lastExDate": "2026-11-23"
     },
     "PAVE": {
-      "exDate": "2027-06-28",
-      "status": "projected",
-      "declaredDate": null,
-      "DivDate": null,
-      "amount": 0.1027,
+      "exDate": "2026-12-30",
+      "status": "declared",
+      "declaredDate": "2026-01-20",
+      "DivDate": "2026-01-20",
+      "amount": 0.395878,
       "frequency": "semi-annual",
-      "payDate": "2027-07-07",
+      "payDate": "2027-01-05",
       "lastExDate": "2026-06-29"
     },
     "PAYC": {
@@ -8635,13 +8635,13 @@
       "lastExDate": "2026-12-15"
     },
     "QYLD": {
-      "exDate": "2027-01-20",
-      "status": "projected",
-      "declaredDate": null,
-      "DivDate": null,
-      "amount": 0.1714,
+      "exDate": "2026-12-30",
+      "status": "declared",
+      "declaredDate": "2026-12-29",
+      "DivDate": "2026-12-29",
+      "amount": 0.459903,
       "frequency": "monthly",
-      "payDate": "2027-01-23",
+      "payDate": "2027-01-05",
       "lastExDate": "2026-12-21"
     },
     "R": {
@@ -8905,14 +8905,14 @@
       "lastExDate": "2026-12-18"
     },
     "ROBO": {
-      "exDate": "2026-12-29",
-      "status": "declared",
-      "declaredDate": "2026-12-28",
-      "DivDate": "2026-12-28",
+      "exDate": "2027-12-29",
+      "status": "projected",
+      "declaredDate": null,
+      "DivDate": null,
       "amount": 0.2915,
       "frequency": "annual",
-      "payDate": "2026-12-31",
-      "lastExDate": "2025-12-30"
+      "payDate": "2028-01-01",
+      "lastExDate": "2026-12-29"
     },
     "ROK": {
       "exDate": "2027-02-15",
@@ -9475,14 +9475,14 @@
       "lastExDate": "2026-06-29"
     },
     "SILJ": {
-      "exDate": "2026-12-29",
-      "status": "declared",
-      "declaredDate": "2026-07-23",
-      "DivDate": "2026-07-23",
+      "exDate": "2027-12-29",
+      "status": "projected",
+      "declaredDate": null,
+      "DivDate": null,
       "amount": 0.55119504,
       "frequency": "annual",
-      "payDate": "2026-12-30",
-      "lastExDate": "2025-12-29"
+      "payDate": "2027-12-30",
+      "lastExDate": "2026-12-29"
     },
     "SIRI": {
       "exDate": "2027-02-05",
@@ -9625,14 +9625,14 @@
       "lastExDate": "2026-11-20"
     },
     "SMH": {
-      "exDate": "2026-12-29",
-      "status": "declared",
-      "declaredDate": "2026-12-28",
-      "DivDate": "2026-12-28",
+      "exDate": "2027-12-29",
+      "status": "projected",
+      "declaredDate": null,
+      "DivDate": null,
       "amount": 0.1696,
       "frequency": "annual",
-      "payDate": "2026-12-31",
-      "lastExDate": "2026-12-21"
+      "payDate": "2028-01-02",
+      "lastExDate": "2026-12-29"
     },
     "SMP": {
       "exDate": "2027-02-15",
@@ -10775,13 +10775,13 @@
       "lastExDate": "2026-11-16"
     },
     "URA": {
-      "exDate": "2026-12-29",
+      "exDate": "2027-06-29",
       "status": "projected",
       "declaredDate": null,
       "DivDate": null,
       "amount": 2.084331,
       "frequency": "semi-annual",
-      "payDate": "2027-01-06",
+      "payDate": "2027-07-07",
       "lastExDate": "2025-12-30"
     },
     "URI": {
@@ -11675,14 +11675,14 @@
       "lastExDate": "2026-11-24"
     },
     "WLY": {
-      "exDate": "2026-12-29",
-      "status": "declared",
-      "declaredDate": "2026-12-16",
-      "DivDate": "2026-12-16",
+      "exDate": "2027-03-30",
+      "status": "projected",
+      "declaredDate": null,
+      "DivDate": null,
       "amount": 0.3575,
       "frequency": "quarterly",
-      "payDate": "2027-01-14",
-      "lastExDate": "2026-10-06"
+      "payDate": "2027-04-15",
+      "lastExDate": "2026-12-29"
     },
     "WM": {
       "exDate": "2027-03-05",
